@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header{
+    background-color: #4CAF50;
+    color: white;
+    padding: 50px ;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+h1{
+    margin: 0;
+}
+
+h6{
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+strong{
+    font-size: 1.2rem;
+    display: block;
+    margin: 10px 0;
+    color: #333;
+}
+
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+table, th, td{
+    border: 1px solid #ddd;
+}
+
+th, td{
+    padding: 10px;
+    text-align: left;
+}
+
+th{
+    background-color: #4CAF50;
+    color: white;
+}
+
+button{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding:10px;
+    cursor: pointer;
+}
+
+.contact-info{
+    margin: 20px 0;
+}
+
+.contact-info a{
+    text-decoration: none;
+    color: #4CAF50;
+}
+
+img{
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
